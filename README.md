@@ -1,5 +1,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=imlegend19&style=for-the-badge)
 
+
+
 <!--
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hello World! </h1>
 
@@ -52,8 +54,9 @@ My name is Mahen Gandhi.
 ### Let's connect ? 🤝
 
 <p align="left">
-<a style="height: 100%" href="https://www.linkedin.com/in/mahen-gandhi"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white"/></a>
-<a style="height: 100%" href="mailto:mahengandhi19@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/mahen-gandhi"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat&logo=linkedin-white&logoColor=fff" alt="LinkedIn"/></a>
+  <a href="mailto:mahengandhi19@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://www.toptal.com/developers/resume/mahen-gandhi#N0glvm"><img src="https://img.shields.io/badge/Toptal-Top%203%25%20Talent-204ECF?style=flat&logo=toptal&logoColor=white" alt="Toptal"/></a>
 </p>
 
 <!--
